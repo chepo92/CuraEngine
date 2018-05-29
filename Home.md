@@ -1,3 +1,3 @@
 Welcome to the CuraEngine wiki!
 
-[[Glossary|Glossary]]
+[[Glossary for dummies|Glossary]]
