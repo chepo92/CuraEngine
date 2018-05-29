@@ -16,5 +16,6 @@ You're very welcome to contribute:
 - **Polygon:** A 2D shape created by the intersection of a horizontal plane at a given height "slicing" through a 3D object. Each **layer** (see above) is comprised of one or more polygons, which form the object's **walls** (see below).
 - **Shell:** The top and bottom layers, as well as walls.
 - **Skin:** The top and bottom layers only.
+- **Insect:** See Wall.
 - **Wall:** The contour of a layer. Typically comprised of inner walls and outer walls. The terms "inner" and "outer" do not refer to the actual shape of the printed object, but rather which side of the wall they are. Inner walls form the surface touching the infill inside the model, and outer walls form the surface touching the air (and support material) outside the model.
 - **Winding Order:** The order of the points forming a **polygon** (see above). In CuraEngine, if the points around the polygon are in clockwise order, the polygon is considered to be a hole in the layer, whereas if they are in counter-clockwise order, they are considered to be a solid area.
