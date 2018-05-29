@@ -6,11 +6,13 @@ You're very welcome to contribute:
 
 # 3D Printing Terms
 
+- **Coasting:** Coasting replaces the last part of an extrusion path by a travel move. This way excess pressure is released from the nozzle, thus decreasing the chance of material leaking from the nozzle while traveling.
 - **Layer:** 3D printing is done in thin layers of material. These layers are 2D shapes which when stacked vertically, form a 3D object.
 - **Retraction:** When the printer's material feeder runs backwards for a short amount of time to pull material away from the hot end. This prevents passive oozing/dripping of materials in-between actual printed lines.
 - **Travel:** A movement without extruding any filament.
 
 # Cura Engine Terms
+
 - **Combing:** A movement that tries to avoid crossing walls
 - **Insect:** See Wall.
 - **Link:** Result of the mechanism to detect if there is any overlap between lines, if there is a link, there is an overlap
