@@ -8,7 +8,7 @@ You're very welcome to contribute:
 
 - **Layer:** 3D printing is done in thin layers of material. These layers are 2D shapes which when stacked vertically, form a 3D object.
 - **Retraction:** When the printer's material feeder runs backwards for a short amount of time to pull material away from the hot end. This prevents passive oozing/dripping of materials in-between actual printed lines.
-- **Travel:** A movement without printing any filament.
+- **Travel:** A movement without extruding any filament.
 
 # Cura Engine Terms
 - **Combing:** A movement that tries to avoid crossing walls
