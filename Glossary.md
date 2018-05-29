@@ -1,4 +1,4 @@
-Welcome to the CuraEngine Glossary for dummies!
+Welcome to the CuraEngine Glossary!
 
 You're very welcome to contribute:
 - Add your terms (alphabetical order)
