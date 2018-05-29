@@ -6,6 +6,7 @@ You're very welcome to contribute:
 
 # 3D Printing Terms
 
+- **Extrusion:** In FDM printer, it refers to feed the hot end with filament. It is an opposite move of retraction.
 - **Coasting:** Coasting replaces the last part of an extrusion path by a travel move. This way excess pressure is released from the nozzle, thus decreasing the chance of material leaking from the nozzle while traveling.
 - **Combing:** A movement that tries to avoid crossing walls
 - **Layer:** 3D printing is done in thin layers of material. These layers are 2D shapes which when stacked vertically, form a 3D object.
