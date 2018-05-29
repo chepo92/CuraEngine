@@ -1,3 +1,3 @@
 Welcome to the CuraEngine wiki!
 
-[[Glossary for dummies|Glossary]]
+[Glossary](https://github.com/Ultimaker/CuraEngine/wiki/Glossary)
