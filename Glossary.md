@@ -6,15 +6,15 @@ You're very welcome to contribute:
 
 # 3D Printing Terms
 
+- **Coasting:** Coasting replaces the last part of an extrusion path by a travel move. This way excess pressure is released from the nozzle, thus decreasing the chance of material leaking from the nozzle while traveling.
+- **Combing:** A movement that tries to avoid crossing walls.
+- **Extruder train:** The feeder, optional Bowden tube, heat zone, hot end and nozzle together.
+- **Extrusion:** In FDM printing, this is applying heated filament to the print, building layers. It is the opposite of **retraction** (see below).
 - **Feeder:** The motor and gearbox that pushes the filament.
 - **Heat zone:** The zone where the filament is heating up while going towards the nozzle. At the beginning of the heat zone the filament is at room temperature. At the end it is at printing temperature.
 - **Hot end:** The hot metal or ceramic bit containing the nozzle.
-- **Nozzle:** The opening where the filament exits the extruder train.
-- **Extruder train:** The feeder, optional Bowden tube, heat zone, hot end and nozzle together.
-- **Extrusion:** In FDM printers, it refers to feed the hot end with filament. It is an opposite move of retraction.
-- **Coasting:** Coasting replaces the last part of an extrusion path by a travel move. This way excess pressure is released from the nozzle, thus decreasing the chance of material leaking from the nozzle while traveling.
-- **Combing:** A movement that tries to avoid crossing walls
 - **Layer:** 3D printing is done in thin layers of material. These layers are 2D shapes which when stacked vertically, form a 3D object.
+- **Nozzle:** The opening where the filament exits the extruder train.
 - **Retraction:** When the printer's material feeder runs backwards for a short amount of time to pull material away from the hot end. This prevents passive oozing/dripping of materials in-between actual printed lines.
 - **Support:** If a portion of the model overhang, you might need to add a facilitated part to help it holds for FDM based printer.
 - **Travel:** A nozzle movement without extruding any filament.
