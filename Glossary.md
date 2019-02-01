@@ -16,13 +16,13 @@ You're very welcome to contribute:
 - **Layer:** 3D printing is done in thin layers of material. These layers are 2D shapes which when stacked vertically, form a 3D object.
 - **Nozzle:** The opening where the filament exits the extruder train.
 - **Retraction:** When the printer's material feeder runs backwards for a short amount of time to pull material away from the hot end. This prevents passive oozing/dripping of materials in-between actual printed lines.
-- **Support:** If a portion of the model overhang, you might need to add a facilitated part to help it holds for FDM based printer.
+- **Support:** A removable structure that helps to print portions of the model that are insufficiently connected to already deposited material, like steep overhangs or new islands (for FDM based printers).
 - **Travel:** A nozzle movement without extruding any filament.
-- **Z seams:** a.k.a layer seam, blobs, zits, or scarring. It refers to the marks appear on prints either in a line or scattered around the model.
+- **Z seams:** a.k.a layer seam, blobs, zits, or scarring. It refers to the marks that appear on prints either as a line or scattered around the model.
 
 # Cura Engine Terms
 - **Link:** Result of the mechanism to detect if there is any overlap between lines, if there is a link, there is an overlap
-- **Part:** a.k.a island. It is a closed polygons that have no overlap with another closed polygons in the 2D layer.
+- **Part:** a.k.a island. It is a closed polygon that has no overlap with any other closed polygon in the 2D layer.
 - **Polygon:** A 2D shape created by the intersection of a horizontal plane at a given height "slicing" through a 3D object. Each **layer** (see above) is comprised of one or more polygons, which form the object's **walls** (see below).
 - **Inset:** An operation on polygons that produces a smaller polygon whose contour keeps a certain distance from the contour of the original polygon. The polygon may also be a larger polygon if the inset distance is negative. This is used for generating walls, concentric infill, brims, support, and many more features.
 - **Shell:** The top and bottom layers, as well as walls.
