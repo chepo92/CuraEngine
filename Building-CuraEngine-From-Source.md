@@ -1,4 +1,3 @@
-# Building CuraEngine from Source
 > **Note:**  
 > We are currently in the process of switch our builds and pipelines to an approach which uses [Conan](https://conan.io/)
 > and pip to manage our dependencies, which are stored on our JFrog Artifactory server and in the pypi.org.
