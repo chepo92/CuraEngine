@@ -1,5 +1,3 @@
-# Internals
-
 > **TODO:** Add workings of BeadingStrategy, Extrusion- junction, line and segment
 
 The Cura Engine is structured as mainly .h files. This is not standard for a C++ project. However, using less cpp files
