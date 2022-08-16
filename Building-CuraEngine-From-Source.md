@@ -1,0 +1,94 @@
+# Building CuraEngine from Source
+> **Note:**  
+> We are currently in the process of switch our builds and pipelines to an approach which uses [Conan](https://conan.io/)
+> and pip to manage our dependencies, which are stored on our JFrog Artifactory server and in the pypi.org.
+> At the moment not everything is fully ported yet, so bare with us.
+
+## System Requirements
+
+### Windows
+- Python 3.6 or higher
+- Ninja 1.10 or higher
+- VS2019 or higher
+- CMake 3.23 or higher
+- nmake
+
+### MacOs
+- Python 3.6 or higher
+- Ninja 1.10 or higher
+- apply clang 11 or higher
+- CMake 3.23 or higher
+- make
+
+### Linux
+- Python 3.6 or higher
+- Ninja 1.10 or higher
+- gcc 9 or higher
+- CMake 3.23 or higher
+- make
+
+## Installation
+We are using conan to manage our dependencies and build configuration. If you have never used [Conan](https://conan.io/) read their [documentation](https://docs.conan.io/en/latest/index.html)
+which is quite extensive and well maintained. 
+
+### 1. Configure Conan
+
+```bash
+pip install conan --upgrade
+conan config install https://github.com/ultimaker/conan-config.git
+conan profile new default --detect --force
+```
+
+Community developers would have to remove the Conan cura repository because it requires credentials.
+```bash
+conan remote remove cura
+```
+
+### 2. Clone CuraEngine
+```bash
+git clone https://github.com/Ultimaker/CuraEngine.git
+cd CuraEngine
+```
+
+### 3. Install & Build CuraEngine (Release OR Debug)
+
+####Release
+```bash
+conan install . --build=missing --update
+cmake --preset release
+cmake --build --preset release
+```
+
+#### Debug
+
+```bash
+conan install . --build=missing --update build_type=Debug
+cmake --preset debug
+cmake --build --preset debug
+```
+
+### 4. Activate Conan Run Environment
+
+```bash
+# For Linux/MacOS
+source build/generators/conanrun.sh
+```
+
+```powershell
+# For Windows (Powershell)
+.\build\generators\conanrun.sh
+```
+
+## Running
+
+You can run CuraEngine using a frontend, such as Cura.
+It is also possible to run CuraEngine from the command line. For that you need a settings JSON file, which can be found in the Ultimaker/Cura repository.
+
+Run `CuraEngine help` for a general description of how to use the CuraEngine tool.
+
+[Set the environment variable](https://help.ubuntu.com/community/EnvironmentVariables) CURA_ENGINE_SEARCH_PATH to the
+appropriate paths, delimited by a colon e.g.
+
+```
+CURA_ENGINE_SEARCH_PATH=/path/to/Cura/resources/definitions:/user/defined/path
+```
