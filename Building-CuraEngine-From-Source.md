@@ -8,7 +8,7 @@
 ### Windows
 - Python 3.6 or higher
 - Ninja 1.10 or higher
-- VS2019 or higher
+- VS2022 or higher
 - CMake 3.23 or higher
 - nmake
 
@@ -22,7 +22,7 @@
 ### Linux
 - Python 3.6 or higher
 - Ninja 1.10 or higher
-- gcc 9 or higher
+- gcc 12 or higher
 - CMake 3.23 or higher
 - make
 
@@ -54,6 +54,7 @@ cd CuraEngine
 ####Release
 ```bash
 conan install . --build=missing --update
+# optional for a specific version: conan install . curaengine/<version>@<user>/<channel> --build=missing --update
 cmake --preset release
 cmake --build --preset release
 ```
