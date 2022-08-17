@@ -38,7 +38,9 @@ conan config install https://github.com/ultimaker/conan-config.git
 conan profile new default --detect --force
 ```
 
-Community developers would have to remove the Conan cura repository because it requires credentials.
+**Community developers would have to remove the Conan cura repository because it requires credentials.**
+
+**Ultimaker developers need to request an account for our JFrog Artifactory server at IT**
 ```bash
 conan remote remove cura
 ```
