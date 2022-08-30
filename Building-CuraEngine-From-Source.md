@@ -42,7 +42,7 @@ conan profile new default --detect --force
 
 **Ultimaker developers need to request an account for our JFrog Artifactory server at IT**
 ```bash
-conan remote remove cura
+conan remote cura
 ```
 
 ### 2. Clone CuraEngine
@@ -53,7 +53,7 @@ cd CuraEngine
 
 ### 3. Install & Build CuraEngine (Release OR Debug)
 
-####Release
+#### Release
 ```bash
 conan install . --build=missing --update
 # optional for a specific version: conan install . curaengine/<version>@<user>/<channel> --build=missing --update
@@ -64,7 +64,7 @@ cmake --build --preset release
 #### Debug
 
 ```bash
-conan install . --build=missing --update build_type=Debug
+conan install . --build=missing --update -s build_type=Debug
 cmake --preset debug
 cmake --build --preset debug
 ```
