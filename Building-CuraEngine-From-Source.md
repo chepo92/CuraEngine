@@ -38,7 +38,7 @@ conan config install https://github.com/ultimaker/conan-config.git
 conan profile new default --detect --force
 ```
 
-**Community developers would have to remove the Conan cura repository because it requires credentials.**
+**Community developers would have to remove the Conan cura repository because it requires credentials (`conan remote remove cura`).**
 
 **Ultimaker developers need to request an account for our JFrog Artifactory server at IT**
 ```bash
@@ -80,6 +80,14 @@ source build/generators/conanrun.sh
 # For Windows (Powershell)
 .\build\generators\conanrun.sh
 ```
+
+### Troubleshooting
+
+Some error messages and their potential causes:
+
+* `[Could not find a package configuration file provided by "rapidjson" (requested version 1.1.0)](https://www.google.com/search?q=Could+not+find+a+package+configuration+file+provided+by+%22rapidjson%22+%28requested+version+1.1.0%29+with+any+of+the+following+names)` &ndash; this error has been encountered when trying to build a version prior to 5.2. Try again on version 5.2 or later.
+* `Make Error: Could not read presets from : Unrecognized "version" field` &ndash; Make sure that you're using CMake 3.23 or later (the version bundled with Ubuntu 22.04 is not new enough).
+* Errors contacting jfrog.artifactory.com or similar &ndash; make sure you've run `conan remote remove cura`.
 
 ## Running
 
