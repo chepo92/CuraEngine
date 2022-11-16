@@ -81,6 +81,19 @@ source build/generators/conanrun.sh
 .\build\generators\conanrun.sh
 ```
 
+### 5. Connecting to Cura 
+If you run cura_app.py with the option --external-backend, Cura will wait for an external backend when hitting the slice button.
+
+You can slice using your development environment by running the following command. 
+
+```bash
+./build/Debug/CuraEngine connect 127.0.0.1:49674
+OR
+./build/Release/CuraEngine connect 127.0.0.1:49674
+```
+
+If a slice fails you will need to increment the port number the next time you run this command. 
+
 ### Troubleshooting
 
 Some error messages and their potential causes:
