@@ -6,21 +6,21 @@
 ## System Requirements
 
 ### Windows
-- Python 3.6 or higher
+- Python 3.10 or higher
 - Ninja 1.10 or higher
 - VS2022 or higher
 - CMake 3.23 or higher
 - nmake
 
 ### MacOs
-- Python 3.6 or higher
+- Python 3.10 or higher
 - Ninja 1.10 or higher
 - apply clang 11 or higher
 - CMake 3.23 or higher
 - make
 
 ### Linux
-- Python 3.6 or higher
+- Python 3.10 or higher
 - Ninja 1.10 or higher
 - gcc 12 or higher
 - CMake 3.23 or higher
@@ -31,6 +31,8 @@ We are using conan to manage our dependencies and build configuration. If you ha
 which is quite extensive and well maintained. 
 
 ### 1. Configure Conan
+
+Before you start, if you use conan for other (big) projects as well, it's a good idea to either switch conan-home and/or backup your existing conan configuration(s).
 
 ```bash
 pip install conan --upgrade
