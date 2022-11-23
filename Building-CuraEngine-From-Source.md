@@ -34,6 +34,8 @@ which is quite extensive and well maintained.
 
 Before you start, if you use conan for other (big) projects as well, it's a good idea to either switch conan-home and/or backup your existing conan configuration(s).
 
+That said, installing our config goes as follows:
+
 ```bash
 pip install conan --upgrade
 conan config install https://github.com/ultimaker/conan-config.git
