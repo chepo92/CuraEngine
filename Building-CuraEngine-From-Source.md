@@ -30,6 +30,9 @@
 We are using conan to manage our dependencies and build configuration. If you have never used [Conan](https://conan.io/) read their [documentation](https://docs.conan.io/en/latest/index.html)
 which is quite extensive and well maintained. 
 
+#### Notes on builds for Windows
+For some people, following these steps in powershell alone don't work all the way. We advice you to either follow the 'Visual Studio' hints in this writeup (probably better if you want to work within that program anyway), or, if you want to use the command-line only (MSVC compiler as standalone, basically), first start 'x64 Native Tools Command Prompt for VS<year>', then start a (sub) powershell in that, _then_ follow the instructions.
+
 ### 1. Configure Conan
 
 Before you start, if you use conan for other (big) projects as well, it's a good idea to either switch conan-home and/or backup your existing conan configuration(s).
@@ -61,6 +64,10 @@ cd CuraEngine
 ```bash
 conan install . --build=missing --update
 # optional for a specific version: conan install . curaengine/<version>@<user>/<channel> --build=missing --update
+```
+
+Skip these next two lines when on Windows, if you want to work in Visual Studio (as opposed to from the command line):
+```bash
 cmake --preset release
 cmake --build --preset release
 ```
@@ -69,9 +76,18 @@ cmake --build --preset release
 
 ```bash
 conan install . --build=missing --update -s build_type=Debug
+```
+
+Skip these next two lines when on Windows, if you want to work in Visual Studio (as opposed to from the command line):
+```bash
 cmake --preset debug
 cmake --build --preset debug
 ```
+
+#### Visual Studio
+
+For working within Visual Studio, on Windows: Perform the debug and/or release steps as above, skipping the appropriate steps.
+Then, open the CuraEngine folder in VisualStudio. Select 'Build All' from the build menu (possibly after selecting whether you want to build the debug or release configuration, in the interface).
 
 ### 4. Activate Conan Run Environment
 
