@@ -122,10 +122,15 @@ Some error messages and their potential causes:
 * `Make Error: Could not read presets from : Unrecognized "version" field` &ndash; Make sure that you're using CMake 3.23 or later (the version bundled with Ubuntu 22.04 is not new enough).
 * Errors contacting jfrog.artifactory.com or similar &ndash; make sure you've run `conan remote remove cura`.
 
-## Running
+# Running CuraEngine
+## From Cura
 
-You can run CuraEngine using a frontend, such as Cura.
-It is also possible to run CuraEngine from the command line. For that you need a settings JSON file, which can be found in the Ultimaker/Cura repository.
+You can run CuraEngine using a frontend, such as Cura. You can find intructions for this on the [Cura wiki](https://github.com/Ultimaker/Cura/wiki/Getting-Started).
+
+## From Command Line
+You can see an example command line input by slicing with Cura and reading the command from the logs.
+
+To run CuraEngine from the command line you need a settings JSON file, which can be found in the Ultimaker/Cura repository.
 
 Run `CuraEngine help` for a general description of how to use the CuraEngine tool.
 
