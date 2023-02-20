@@ -75,7 +75,7 @@ cmake --build --preset release
 #### Debug
 
 ```bash
-conan install . --build=missing --update -s build_type=Debug
+conan install . --build=missing --update -s build_type=Debug -o curaengine:enable_testing=True
 ```
 
 Skip these next two lines when on Windows, if you want to work in Visual Studio (as opposed to from the command line):
