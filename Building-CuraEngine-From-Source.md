@@ -128,15 +128,6 @@ Some error messages and their potential causes:
 You can run CuraEngine using a frontend, such as Cura. You can find intructions for this on the [Cura wiki](https://github.com/Ultimaker/Cura/wiki/Getting-Started).
 
 ## From Command Line
-You can see an example command line input by slicing with Cura and reading the command from the logs.
-
 To run CuraEngine from the command line you need a settings JSON file, which can be found in the Ultimaker/Cura repository.
 
 Run `CuraEngine help` for a general description of how to use the CuraEngine tool.
-
-[Set the environment variable](https://help.ubuntu.com/community/EnvironmentVariables) CURA_ENGINE_SEARCH_PATH to the
-appropriate paths, delimited by a colon e.g.
-
-```
-CURA_ENGINE_SEARCH_PATH=/path/to/Cura/resources/definitions:/user/defined/path
-```
