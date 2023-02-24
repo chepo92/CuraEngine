@@ -3,7 +3,7 @@ Overview
 
 Storing Slice Data
 ----
-Intermediate results obtained during slicing, such as the polygon shapes of a layer, are stored in the `SliceDataStorage` class and its child classes. This data is kept as short as possible, in order to reduce the memory footprint during slicing. Only the data of the previous stage in slicing is available. See the [pipeline](pipeline.md) page for details on these stages.
+Intermediate results obtained during slicing, such as the polygon shapes of a layer, are stored in the `SliceDataStorage` class and its child classes. This data is kept as short as possible, in order to reduce the memory footprint during slicing. Only the data of the previous stage in slicing is available. See the [pipeline](https://github.com/Ultimaker/CuraEngine/wiki/Pipeline) page for details on these stages.
 
 Fixed-point Coordinates
 ----

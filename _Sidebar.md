@@ -20,4 +20,4 @@
   * [Interlocking Structures](https://github.com/Ultimaker/CuraEngine/blob/main/src/InterlockingGenerator.cpp)
   * [Adaptive Layer Height](https://github.com/Ultimaker/CuraEngine/blob/main/src/settings/AdaptiveLayerHeights.cpp)
 * Benchmarking
-  * [Adding Benchmarks]()
+  * [Adding Benchmarks](https://github.com/Ultimaker/CuraEngine/wiki/Benchmarking)
