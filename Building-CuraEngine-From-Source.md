@@ -40,12 +40,10 @@ Before you start, if you use conan for other (big) projects as well, it's a good
 That said, installing our config goes as follows:
 
 ```bash
-pip install conan --upgrade
+pip install conan==1.56
 conan config install https://github.com/ultimaker/conan-config.git
 conan profile new default --detect --force
 ```
-
-Note that we require Conan 1.56> and do not support Conan 2 yet. 
 
 **Community developers would have to remove the Conan cura repository because it requires credentials (`conan remote remove cura`).**
 
