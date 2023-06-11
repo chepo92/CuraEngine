@@ -45,13 +45,6 @@ conan config install https://github.com/ultimaker/conan-config.git
 conan profile new default --detect --force
 ```
 
-**Community developers would have to remove the Conan cura repository because it requires credentials (`conan remote remove cura`).**
-
-**Ultimaker developers need to request an account for our JFrog Artifactory server at IT**
-```bash
-conan remote cura
-```
-
 ### 2. Clone CuraEngine
 ```bash
 git clone https://github.com/Ultimaker/CuraEngine.git
