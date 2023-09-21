@@ -86,7 +86,7 @@ Then, open the CuraEngine folder in VisualStudio. Select 'Build All' from the bu
 
 ```bash
 # For Linux/MacOS
-source build/generators/conanrun.sh
+source build/generators/[Debug,Release]/conanrun.sh
 ```
 
 ```powershell
