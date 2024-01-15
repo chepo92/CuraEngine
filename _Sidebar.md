@@ -10,7 +10,7 @@
   * [G-Code Export](https://github.com/Ultimaker/CuraEngine/wiki/Gcode-Export)
   * [Inserts](https://github.com/Ultimaker/CuraEngine/wiki/Inserts)
 * General
-  * [Scene](https://github.com/Ultimaker/CuraEngine/wiki/Scene)
+  * [Architecture](https://github.com/Ultimaker/CuraEngine/wiki/Architecture)
   * [Settings](https://github.com/Ultimaker/CuraEngine/wiki/Settings)
   * [Polygon Simplification](https://github.com/Ultimaker/CuraEngine/wiki/Simplify)
 * Support
