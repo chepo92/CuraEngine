@@ -13,6 +13,7 @@
   * [Architecture](https://github.com/Ultimaker/CuraEngine/wiki/Architecture)
   * [Settings](https://github.com/Ultimaker/CuraEngine/wiki/Settings)
   * [Polygon Simplification](https://github.com/Ultimaker/CuraEngine/wiki/Simplify)
+  * [Geometric Base Types](https://github.com/Ultimaker/CuraEngine/wiki/Geometric-Base-Types)
 * Support
   * [Regular Support](https://github.com/Ultimaker/CuraEngine/blob/main/src/support.cpp)
   * [Tree Support](https://github.com/Ultimaker/CuraEngine/blob/main/src/TreeSupport.cpp)
