@@ -61,7 +61,7 @@ An `OpenPolyline` considers the list of points as is. Each point is linked to th
 Geometrically, a `ClosedPolyline` is different from an open one because we can differentiate an inner and outer relative to the line. A point can be "inside" or "outside"
 
 ## Explicitely closed
-An explicitely closed polyline has an extra ending point at the same position of the starting point. However it is a bit hard to ensure that the ending and starting point are always at the very same position, so it is actually possible to create inconsistent lines with this representation. This type of line should not be used for new developments.
+An explicitely closed `Polyline` has an extra ending point at the same position of the starting point. However it is a bit hard to ensure that the ending and starting point are always at the very same position, so it is actually possible to create inconsistent lines with this representation. This type of line should not be used for new developments.
 
 ![geometry-exp-closed-polyline](https://github.com/Ultimaker/CuraEngine/assets/601114/8d79bd42-4fc7-4080-9186-ce72ffc339fa)
 
@@ -72,28 +72,28 @@ It is also good to note that ClipperLib always expects and returns this kind of 
 ![geometry-imp-closed-polyline](https://github.com/Ultimaker/CuraEngine/assets/601114/97b3840d-38fb-4532-af04-130c49e26b65)
 
 # Polygon
-A `Polygon` is a closed polyline (implicitely or explicitely) for which we also consider the inside to be an actual surface. Thus is provides a bit more functionalities, like computation of the area.
+A `Polygon` is a closed `Polyline` (implicitely or explicitely) for which we also consider the inside to be an actual surface. Thus is provides a bit more functionalities, like computation of the area.
 
 ![geometry-polygon](https://github.com/Ultimaker/CuraEngine/assets/601114/9b0ee3d6-f0e8-4fbb-aa2f-731adc52d937)
 
 # LinesSet
 A `LinesSet` is a generic container for multiple lines. The lines have no specific relation to each other.
-Due to its implementation, a LinesSet can contain only a single types of lines. If you need to store polylines of different types, use a MixedLinesSet instead. This should be preferred for new developments, as it allows for more flexibility.
+Due to its implementation, a `LinesSet` can contain only a single type of lines. If you need to store `Polylines` of different types, use a `MixedLinesSet` instead. This should be preferred for new developments, as it allows for more flexibility.
 
 ![geometry-linesset](https://github.com/Ultimaker/CuraEngine/assets/601114/bf75561b-4264-4ae4-8dfa-fe0f179d7d7a)
 
 # Shape
-A `Shape` is a specific kind of `LinesSet` containing `Polygon`s. Some of them are considerd to be external outlines, and other as holes, so you can define a very complex surface.
+A `Shape` is a specific kind of `LinesSet` containing `Polygon`s. Some of them are considered to be external outlines, and other as holes, so you can define a very complex surface.
 Note that by convention, ClipperLib identifies outlines as being oriented counter-clockwise and holes clockwise. Holes will also return a negative area. In the example above, the polygon would actually be a hole.
 
 ![geometry-shape](https://github.com/Ultimaker/CuraEngine/assets/601114/84798bdb-3e0d-42ec-aed4-be26219b824f)
 
 # SingleShape
-A `SingleShape` is, at is states, a shape containing a single outline polygon, which may have holes. Note that this is not ensured programmatically, so it is technically possible to add many outlines in a `SingleShape`. This type mostly exists as an explicit return type.
+A `SingleShape` is a shape containing a single outline polygon, which may have holes. Note that this is not ensured programmatically, so it is technically possible to add many outlines in a `SingleShape`. This type mostly exists as an explicit return type.
 
 ![geometry-singleshape](https://github.com/Ultimaker/CuraEngine/assets/601114/ee876887-790e-4f3d-a45a-054f5f357d6e)
 
 # MixedLinesSet
-A MixedLinesSet can contain various types of polylines, so it is suitable in many situations. It also differs very much with a LinesSet because it uses shared pointer to store the actual polylines, so they can be easily used by different objects without copy.
+A MixedLinesSet can contain various types of `Polylines`, so it is suitable in many situations. It also differs very much with a `LinesSet` because it uses shared pointer to store the actual `Polylines`, so they can be easily used by different objects without copy.
 
 ![geometry-mixedlinesset](https://github.com/Ultimaker/CuraEngine/assets/601114/93a4603b-9948-45f0-9eb3-b5c68761b631)
