@@ -50,7 +50,7 @@ A `PointsSet` is just a generic container of points. It provides some global tra
 ![geometry-points-set](https://github.com/Ultimaker/CuraEngine/assets/601114/66ef7c7d-9b9e-4a02-aaf2-834c69f59ae0)
 
 # Polyline
-A `Polyline` inherits `PointsSet`. When using a polyline, we consider that each points is linked to the previous one by a segment, forming a continuous line. In a polyline, the points order matters. This is abstract as one should always use either OpenPolyLine or ClosedPolyLine
+A `Polyline` inherits `PointsSet`. When using a Polyline, we consider that each points is linked to the previous one by a segment, forming a continuous line. In a Polyline, the points order matters. This is abstract as one should always use either `OpenPolyLine` or `ClosedPolyLine`
 
 # OpenPolyline
 An `OpenPolyline` considers the list of points as is. Each point is linked to the previous one in the list. It may happen that the first and last point are at the same position, somehow forming a closed line, but not considered as such.
