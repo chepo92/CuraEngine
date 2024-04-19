@@ -83,7 +83,7 @@ Due to its implementation, a `LinesSet` can contain only a single type of lines.
 ![geometry-linesset](https://github.com/Ultimaker/CuraEngine/assets/601114/bf75561b-4264-4ae4-8dfa-fe0f179d7d7a)
 
 # Shape
-A `Shape` is a specific kind of `LinesSet` containing `Polygon`s. Some of them are considered to be external outlines, and other as holes, so you can define a very complex surface.
+A `Shape` is a specific kind of `LinesSet` containing one or more `Polygon` objects. Some of them are considered to be external outlines, and other as holes, so you can define a very complex surface.
 Note that by convention, ClipperLib identifies outlines as being oriented counter-clockwise and holes clockwise. Holes will also return a negative area. In the example above, the polygon would actually be a hole.
 
 ![geometry-shape](https://github.com/Ultimaker/CuraEngine/assets/601114/84798bdb-3e0d-42ec-aed4-be26219b824f)
