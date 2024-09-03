@@ -22,7 +22,7 @@
 ### Linux
 - Python 3.10 or higher
 - Ninja 1.10 or higher
-- gcc 12 or higher
+- gcc 13 or higher
 - CMake 3.23 or higher
 - make
 
@@ -40,7 +40,7 @@ Before you start, if you use conan for other (big) projects as well, it's a good
 That said, installing our config goes as follows:
 
 ```bash
-pip install conan==1.56
+pip install conan==1.65
 conan config install https://github.com/ultimaker/conan-config.git
 conan profile new default --detect --force
 ```
