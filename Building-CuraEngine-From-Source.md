@@ -1,34 +1,31 @@
-> **Note:**  
-> We are currently in the process of switch our builds and pipelines to an approach which uses [Conan](https://conan.io/)
-> and pip to manage our dependencies, which are stored on our JFrog Artifactory server and in the pypi.org.
-> At the moment not everything is fully ported yet, so bear with us.
-
 ## System Requirements
 
 ### Windows
-- Python 3.10 or higher
+- Python 3.12 or higher
 - Ninja 1.10 or higher
 - VS2022 or higher
 - CMake 3.23 or higher
 - nmake
+- Conan >=2.7.0 <3.0.0
 
 ### MacOs
-- Python 3.10 or higher
+- Python 3.12 or higher
 - Ninja 1.10 or higher
 - apply clang 11 or higher
 - CMake 3.23 or higher
 - make
+- Conan >=2.7.0 <3.0.0
 
 ### Linux
-- Python 3.10 or higher
+- Python 3.12 or higher
 - Ninja 1.10 or higher
 - gcc 13 or higher
 - CMake 3.23 or higher
 - make
+- Conan >=2.7.0 <3.0.0
 
 ## Installation
-We are using conan to manage our dependencies and build configuration. If you have never used [Conan](https://conan.io/) read their [documentation](https://docs.conan.io/en/latest/index.html)
-which is quite extensive and well maintained. 
+We are using conan to manage our dependencies and build configuration. If you have never used [Conan](https://conan.io/) read their [documentation](https://docs.conan.io/2/) which is quite extensive and well maintained. 
 
 #### Notes on builds for Windows
 For some people, following these steps in powershell alone don't work all the way. We advice you to either follow the 'Visual Studio' hints in this writeup (probably better if you want to work within that program anyway), or, if you want to use the command-line only (MSVC compiler as standalone, basically), first start 'x64 Native Tools Command Prompt for VS<year>', then start a (sub) powershell in that, _then_ follow the instructions.
@@ -40,9 +37,9 @@ Before you start, if you use conan for other (big) projects as well, it's a good
 That said, installing our config goes as follows:
 
 ```bash
-pip install conan==1.65
+pip install conan==2.7.1
 conan config install https://github.com/ultimaker/conan-config.git
-conan profile new default --detect --force
+conan profile detect --force
 ```
 
 ### 2. Clone CuraEngine
@@ -56,25 +53,24 @@ cd CuraEngine
 #### Release
 ```bash
 conan install . --build=missing --update
-# optional for a specific version: conan install . curaengine/<version>@<user>/<channel> --build=missing --update
 ```
 
 Skip these next two lines when on Windows, if you want to work in Visual Studio (as opposed to from the command line):
 ```bash
-cmake --preset release
-cmake --build --preset release
+cmake --preset conan-release
+cmake --build --preset conan-release
 ```
 
 #### Debug
 
 ```bash
-conan install . --build=missing --update -s build_type=Debug -o curaengine:enable_testing=True
+conan install . --build=missing --update -s build_type=Debug
 ```
 
 Skip these next two lines when on Windows, if you want to work in Visual Studio (as opposed to from the command line):
 ```bash
-cmake --preset debug
-cmake --build --preset debug
+cmake --preset conan-debug
+cmake --build --preset conan-debug
 ```
 
 #### Visual Studio
@@ -86,7 +82,7 @@ Then, open the CuraEngine folder in VisualStudio. Select 'Build All' from the bu
 
 ```bash
 # For Linux/MacOS
-source build/generators/[Debug,Release]/conanrun.sh
+source build/[Debug,Release]/generators/conanrun.sh
 ```
 
 ```powershell
@@ -100,9 +96,7 @@ If you run cura_app.py with the option --external-backend, Cura will wait for an
 You can slice using your development environment by running the following command. 
 
 ```bash
-./build/Debug/CuraEngine connect 127.0.0.1:49674
-OR
-./build/Release/CuraEngine connect 127.0.0.1:49674
+./build/[Debug,Release]/CuraEngine connect 127.0.0.1:49674
 ```
 
 If a slice fails you will need to increment the port number the next time you run this command. 
