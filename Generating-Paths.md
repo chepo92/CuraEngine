@@ -34,6 +34,12 @@ Within a plan for an extruder on a layer, there is also a rigid order in which t
 
 Within a part there is a slight flexibility in the order due to the "Infill Before Walls" setting and the "Outer Before Inner Walls" setting.
 
+Model splitting
+----
+We usually don't want to print the model fully solid, but make it mostly hollow instead, in order to minimize print time and used material. However, the external parts can't be printed with the same settings as the internal ones. For everything that will not be visible, we can print as fast as possible, even if the result is not visually perfect. For the visible lines, we need to print slower and with more fine-tuned flow and path settings. Thus the model is separated in multiple printing areas:
+
+![Skin Definitions](https://github.com/user-attachments/assets/436416ad-d456-41f5-ba10-8f8ed45ee82d)
+
 Generating Walls
 ----
 During the stage where the areas are generated for each feature type, one inset was already generated for every wall. These insets are going to become the centreline for each wall. Their vertex coordinates are eventually going to end up in the g-code as the destination coordinates of moves. Some work needs to be done to plan them properly though.
