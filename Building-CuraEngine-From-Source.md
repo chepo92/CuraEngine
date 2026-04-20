@@ -87,7 +87,7 @@ source build/[Debug,Release]/generators/conanrun.sh
 
 ```powershell
 # For Windows (Powershell)
-.\build\generators\conanrun.sh
+.\build\[Debug,Release]\generators\conanrun.bat
 ```
 
 ### 5. Connecting to Cura 
